@@ -12,7 +12,6 @@ class _CalculatorState extends State<Calculator2> {
   String result = "";
 
   void calculate(String operator) {
-    // Fix #3: Use tryParse to safely handle empty/invalid input
     double? num1 = double.tryParse(num1Controller.text);
     double? num2 = double.tryParse(num2Controller.text);
 
